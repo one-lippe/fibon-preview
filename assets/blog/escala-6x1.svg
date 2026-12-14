@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Comparacao de duas semanas de escala: a antiga com seis dias trabalhados e uma folga, a nova com cinco dias e duas folgas">
+<defs>
+<pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.6" fill="#FFFFFF" opacity=".07"/>
+</pattern>
+<linearGradient id="faixa" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0F49A0"/><stop offset=".3" stop-color="#116DFF"/><stop offset=".48" stop-color="#0088CB"/>
+<stop offset=".64" stop-color="#FFCB05"/><stop offset=".8" stop-color="#F97B14"/><stop offset="1" stop-color="#ED1C24"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="630" fill="#0B1C44"/>
+<rect width="1200" height="630" fill="url(#g)"/>
+
+<text x="80" y="86" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2.6" fill="#7E9AD0">EMENDA CONSTITUCIONAL 141 · 16/10/2026</text>
+<text x="80" y="150" font-family="'Arial Black',system-ui,sans-serif" font-size="54" font-weight="900" fill="#FFFFFF">A folga semanal dobrou</text>
+
+<g font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1.4" fill="#7E9AD0">
+<text x="400" y="222">SEG</text><text x="500" y="222">TER</text><text x="600" y="222">QUA</text><text x="700" y="222">QUI</text><text x="800" y="222">SEX</text><text x="900" y="222">SÁB</text><text x="1000" y="222">DOM</text>
+</g>
+
+<g font-family="system-ui,'Segoe UI',Arial,sans-serif" fill="#FFFFFF">
+<text x="80" y="288" font-size="26" font-weight="800">ANTES</text>
+<text x="80" y="318" font-size="19" font-weight="600" fill="#7E9AD0">6 dias · 1 folga</text>
+</g>
+<g>
+<rect x="396" y="248" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="496" y="248" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="596" y="248" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="696" y="248" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="796" y="248" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="896" y="248" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="996" y="248" width="86" height="88" rx="12" fill="#FFCB05"/>
+<text x="1039" y="300" text-anchor="middle" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="800" fill="#0B1C44">FOLGA</text>
+</g>
+
+<g font-family="system-ui,'Segoe UI',Arial,sans-serif" fill="#FFFFFF">
+<text x="80" y="438" font-size="26" font-weight="800">AGORA</text>
+<text x="80" y="468" font-size="19" font-weight="600" fill="#7E9AD0">5 dias · 2 folgas</text>
+</g>
+<g>
+<rect x="396" y="398" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="496" y="398" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="596" y="398" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="696" y="398" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="796" y="398" width="86" height="88" rx="12" fill="#116DFF"/>
+<rect x="896" y="398" width="86" height="88" rx="12" fill="#FFCB05"/>
+<text x="939" y="450" text-anchor="middle" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="800" fill="#0B1C44">FOLGA</text>
+<rect x="996" y="398" width="86" height="88" rx="12" fill="#FFCB05"/>
+<text x="1039" y="450" text-anchor="middle" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="800" fill="#0B1C44">FOLGA</text>
+</g>
+
+<g font-family="system-ui,'Segoe UI',Arial,sans-serif">
+<rect x="80" y="528" width="300" height="56" rx="14" fill="#FFFFFF" opacity=".08"/>
+<text x="104" y="563" font-size="22" font-weight="800" fill="#FFFFFF">42h <tspan font-weight="600" fill="#7E9AD0">em dez/2026</tspan></text>
+<rect x="400" y="528" width="300" height="56" rx="14" fill="#FFFFFF" opacity=".08"/>
+<text x="424" y="563" font-size="22" font-weight="800" fill="#FFFFFF">40h <tspan font-weight="600" fill="#7E9AD0">em dez/2027</tspan></text>
+<text x="1120" y="563" text-anchor="end" font-size="21" font-weight="800" letter-spacing="1.2" fill="#FFCB05">GRUPO FIBON</text>
+</g>
+
+<rect x="0" y="624" width="1200" height="6" fill="url(#faixa)"/>
+</svg>

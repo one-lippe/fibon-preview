@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Curva de demanda de novembro ao Carnaval acima da linha reta da folha fixa, com a area do pico destacada">
+<defs>
+<pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.6" fill="#FFFFFF" opacity=".07"/>
+</pattern>
+<linearGradient id="faixa" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0F49A0"/><stop offset=".3" stop-color="#116DFF"/><stop offset=".48" stop-color="#0088CB"/>
+<stop offset=".64" stop-color="#FFCB05"/><stop offset=".8" stop-color="#F97B14"/><stop offset="1" stop-color="#ED1C24"/>
+</linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#FFCB05" stop-opacity=".45"/>
+<stop offset="1" stop-color="#FFCB05" stop-opacity=".03"/>
+</linearGradient>
+<marker id="pf" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto">
+<path d="M1,1 L8,4.5 L1,8 Z" fill="#FFCB05"/>
+</marker>
+</defs>
+<rect width="1200" height="630" fill="#0B1C44"/>
+<rect width="1200" height="630" fill="url(#g)"/>
+
+<text x="80" y="86" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2.6" fill="#7E9AD0">DE NOVEMBRO AO CARNAVAL</text>
+<text x="1120" y="86" text-anchor="end" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="1.2" fill="#FFCB05">GRUPO FIBON</text>
+<text x="80" y="148" font-family="'Arial Black',system-ui,sans-serif" font-size="54" font-weight="900" fill="#FFFFFF">A demanda é temporária.</text>
+<text x="80" y="200" font-family="'Arial Black',system-ui,sans-serif" font-size="54" font-weight="900" fill="#FFCB05">A folha, não.</text>
+
+<path d="M180,412 C 270,408 300,372 360,335 C 440,284 470,244 540,232 C 600,222 660,212 720,215 C 790,219 840,240 900,268 C 970,310 1000,392 1060,412 L1060,480 L180,480 Z" fill="url(#area)"/>
+<path d="M180,412 C 270,408 300,372 360,335 C 440,284 470,244 540,232 C 600,222 660,212 720,215 C 790,219 840,240 900,268 C 970,310 1000,392 1060,412" fill="none" stroke="#FFCB05" stroke-width="5" stroke-linecap="round"/>
+
+<line x1="150" y1="480" x2="1090" y2="480" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2"/>
+<line x1="150" y1="412" x2="1090" y2="412" stroke="#116DFF" stroke-width="4" stroke-dasharray="12 9"/>
+<text x="150" y="400" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="1.2" fill="#6E9BFF">EQUIPE BASE (FOLHA FIXA)</text>
+
+<line x1="720" y1="408" x2="720" y2="226" stroke="#FFCB05" stroke-width="3" marker-end="url(#pf)"/>
+<text x="742" y="316" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="800" fill="#FFCB05">+ REFORÇO</text>
+<text x="742" y="344" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#7E9AD0">entra e sai pelo contrato</text>
+<text x="720" y="196" text-anchor="middle" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#FFFFFF">PICO</text>
+
+<g font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="1.4" fill="#7E9AD0">
+<text x="180" y="512" text-anchor="middle">OUT</text>
+<text x="360" y="512" text-anchor="middle">NOV</text>
+<text x="540" y="512" text-anchor="middle">DEZ</text>
+<text x="720" y="512" text-anchor="middle">JAN</text>
+<text x="900" y="512" text-anchor="middle">FEV</text>
+<text x="1060" y="512" text-anchor="middle">MAR</text>
+</g>
+
+<g font-family="system-ui,'Segoe UI',Arial,sans-serif">
+<rect x="80" y="544" width="340" height="52" rx="14" fill="#FFFFFF" opacity=".08"/>
+<text x="104" y="576" font-size="21" font-weight="800" fill="#FFFFFF">1ª parcela do 13º <tspan font-weight="600" fill="#7E9AD0">até 30/11</tspan></text>
+<rect x="440" y="544" width="300" height="52" rx="14" fill="#FFFFFF" opacity=".08"/>
+<text x="464" y="576" font-size="21" font-weight="800" fill="#FFFFFF">2ª parcela <tspan font-weight="600" fill="#7E9AD0">até 20/12</tspan></text>
+</g>
+
+<rect x="0" y="624" width="1200" height="6" fill="url(#faixa)"/>
+</svg>
